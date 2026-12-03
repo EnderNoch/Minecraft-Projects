@@ -69,6 +69,8 @@ Not official Minecraft products. Not approved by or associated with Mojang or Mi
 
 ## Po polsku
 
+*[In English above.](#user-content-minecraft-projects)*
+
 Mody i paczki zasobów od [EnderNoch](https://github.com/EnderNoch) do Minecraft Java Edition 26.3.
 Każdy robi jedną małą rzecz, trzyma się wyglądu vanilli i jest sprawdzony w grze, zanim trafi do
 sieci.
