@@ -1,0 +1,18 @@
+{
+	"endernoch-mods.title": "EnderNoch's Mods",
+	"endernoch-mods.enabled": "Mod",
+	"endernoch-mods.enabled.on": "On",
+	"endernoch-mods.enabled.off": "Off",
+	"endernoch-mods.enabled.tooltip": "%s\n\nTurning the mod on or off takes effect when the game starts again.",
+	"endernoch-mods.enabled.tooltip.missing": "%s\n\nNeeds %s, which is not installed, so the mod stays off.",
+	"endernoch-mods.settings": "Settings",
+	"endernoch-mods.no_settings": "This mod has no other settings.",
+	"endernoch-mods.restart.needed": "Restarts the game, so the mods you turned on or off take effect.",
+	"endernoch-mods.restart.not_needed": "Nothing to restart for: no mod was turned on or off.",
+	"endernoch-mods.restart.in_world": "Leave the world first; the game restarts from the title screen.",
+	"endernoch-mods.centered-loading-bar.description": "Hides the Mojang logo on loading screens and moves the loading bar to the middle.",
+	"endernoch-mods.hotbar-numbers.description": "Draws the numbers 1-9 over the hotbar slots, on the HUD and in every inventory.",
+	"endernoch-mods.options-icon.description": "Moves Options into the title screen's icon row and puts a Restart Game button in its place.",
+	"endernoch-mods.pack-tree.description": "Groups resource packs into folders on the pack screen, without changing their order.",
+	"endernoch-mods.random-teleport.description": "Adds /rtp, which teleports the player who types it to a random safe spot on the surface. Its setting lives on the server: /rtp allplayers true or false."
+}

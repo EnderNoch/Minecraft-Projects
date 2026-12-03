@@ -6,6 +6,31 @@ game before it goes out.
 
 *[Po polsku niżej.](#po-polsku)*
 
+## EnderNoch's Mods: all the mods in one
+
+<img src="images/endernochs-mods-icon.png" width="128" alt="EnderNoch's Mods icon">
+
+This repository is also a mod of its own: **EnderNoch's Mods** puts Centered Loading Bar, Hotbar
+Numbers, Options Icon, [Pack Tree](https://github.com/EnderNoch/Pack-Tree) and Random Teleport into
+one jar, so one file in the `mods` folder replaces five. Its settings (the button next to it in
+[Mod Menu](https://modrinth.com/mod/modmenu)) have a tab for each mod, like the Create World screen:
+at the top of the tab the mod is turned on or off, under it are the mod's own settings, the same
+as when it is installed on its own. Turning a mod on or off takes effect when the game starts
+again; a Restart Game button is right there.
+
+- **Download:** [Releases](https://github.com/EnderNoch/Minecraft-Projects/releases) of this
+  repository. Needs a profile with [Fabric Loader](https://fabricmc.net/use/); Options Icon also
+  needs Fabric API and stays off without it.
+- **Settings are kept per mod** in the same files as the single mods use
+  (`config/hotbar-numbers.json` and so on), and which mods are on in `config/endernoch-mods.json`.
+- **Do not install it together with the single mods** it contains: the game says which one to
+  remove.
+- **Building:** the mod has no copy of the mods' code; it is compiled from their repositories. Clone
+  them into a folder `MC Fabric Mods` next to this repository (or set `mods_dir` in
+  `gradle.properties`), then run `./gradlew build` with JDK 25. The jar is in `build/libs`.
+
+## Every project on its own
+
 | | Project | What it does | |
 | :---: | --- | --- | :---: |
 | <img src="images/centered-loading-bar-icon.png" width="96" alt=""> | **[Centered Loading Bar](https://github.com/EnderNoch/Centered-Loading-Bar)**<br>Fabric mod | Hides the Mojang Studios logo on loading screens and moves the loading bar to the middle of the screen. Client-side, needs only Fabric Loader.<br>[Releases](https://github.com/EnderNoch/Centered-Loading-Bar/releases/latest) | <img src="images/centered-loading-bar.png" width="200" alt="Centered Loading Bar"> |
@@ -25,7 +50,8 @@ still zipped, into the `resourcepacks` folder and are turned on in **Options →
 
 ## License
 
-Each project has its own license, see its repository.
+Each project has its own license, see its repository. EnderNoch's Mods (the code in this
+repository) is under the [MIT License](LICENSE).
 
 Not official Minecraft products. Not approved by or associated with Mojang or Microsoft.
 
@@ -35,6 +61,22 @@ Not official Minecraft products. Not approved by or associated with Mojang or Mi
 
 Mody i paczki zasobów do Minecraft Java Edition 26.3 od EnderNoch. Każdy robi jedną małą rzecz,
 trzyma się wyglądu vanilli i jest sprawdzony w grze, zanim trafi do sieci.
+
+### EnderNoch's Mods: wszystkie mody w jednym
+
+To repozytorium jest też osobnym modem: **EnderNoch's Mods** łączy Centered Loading Bar, Hotbar
+Numbers, Options Icon, [Pack Tree](https://github.com/EnderNoch/Pack-Tree) i Random Teleport w
+jednym pliku, który zastępuje pięć w folderze `mods`. W ustawieniach (przycisk obok niego w
+[Mod Menu](https://modrinth.com/mod/modmenu)) każdy mod ma swoją zakładkę, jak na ekranie
+tworzenia świata: na górze włącza się go albo wyłącza, pod spodem są jego własne ustawienia, te
+same co w osobnym modzie. Włączenie albo wyłączenie działa po ponownym uruchomieniu gry; przycisk
+Zrestartuj grę jest od razu na tym ekranie. Pobieranie z
+[Releases](https://github.com/EnderNoch/Minecraft-Projects/releases) tego repozytorium, wymaga
+Fabric Loadera (Options Icon także Fabric API). Ustawienia każdego moda zostają w jego pliku, a
+nie instaluje się go razem z modami, które zawiera. Budowanie: obok tego repozytorium folder
+`MC Fabric Mods` z repozytoriami tych modów, potem `./gradlew build` na JDK 25.
+
+### Każdy projekt osobno
 
 | | Projekt | Co robi | |
 | :---: | --- | --- | :---: |
@@ -51,4 +93,5 @@ w ich repozytoriach. Mody wymagają profilu z
 [Fabric Loaderem](https://fabricmc.net/use/) i trafiają do folderu `mods`; paczki zasobów, bez
 rozpakowywania, do folderu `resourcepacks`, a włącza się je w **Opcje → Paczki zasobów**.
 
-Licencja: każdy projekt ma własną, opisaną w jego repozytorium.
+Licencja: każdy projekt ma własną, opisaną w jego repozytorium; EnderNoch's Mods (kod w tym
+repozytorium) jest na [licencji MIT](LICENSE).

@@ -1,0 +1,115 @@
+import groovy.json.JsonOutput
+import groovy.json.JsonSlurper
+
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+base {
+	archivesName = project.name
+}
+
+repositories {
+	maven {
+		name = 'TerraformersMC'
+		url = 'https://maven.terraformersmc.com/releases/'
+	}
+	maven {
+		name = 'Fabric'
+		url = 'https://maven.fabricmc.net/'
+	}
+}
+
+// The mods in the bundle are compiled from their own repositories, not copied: a change made there
+// is in the bundle with the next build. They are looked for in mods_dir (gradle.properties), by
+// default the folder "MC Fabric Mods" next to this repository, each under its folder name or under
+// the name `git clone` gives it (the repository name). Each entry: module id (as in
+// pl.endernoch.mods.Module), its folder names, the source folders inside it and its mixin config.
+def modsDir = file(project.mods_dir ?: "${rootDir.parent}/MC Fabric Mods")
+def modules = [
+	[id: 'centered-loading-bar', dirs: ['centered-loading-bar', 'Centered-Loading-Bar'], roots: ['src/main'],
+	 mixins: 'src/main/resources/centered-loading-bar.mixins.json'],
+	[id: 'hotbar-numbers', dirs: ['Hotbar Numbers', 'Hotbar-Numbers'], roots: ['src/main'],
+	 mixins: 'src/main/resources/hotbar-numbers.mixins.json'],
+	[id: 'options-icon', dirs: ['Options Icon', 'Options-Icon'], roots: ['src/main'],
+	 mixins: 'src/main/resources/options-icon.mixins.json'],
+	[id: 'pack-tree', dirs: ['pack-tree', 'Pack-Tree'], roots: ['common/src/main', 'fabric/src/main'],
+	 mixins: 'common/src/main/resources/pack-tree.mixins.json'],
+	[id: 'random-teleport', dirs: ['Random Teleport', 'Random-Teleport'], roots: ['src/main'],
+	 mixins: 'src/main/resources/random-teleport.mixins.json'],
+]
+modules.each { module ->
+	def found = module.dirs.collect { new File(modsDir, it) }.find { it.isDirectory() }
+	if (found == null) {
+		throw new GradleException("${module.id} not found in ${modsDir} (looked for ${module.dirs.join(' and ')}); clone it there or set mods_dir in gradle.properties")
+	}
+	module.dir = found.name
+}
+
+sourceSets {
+	main {
+		modules.each { module ->
+			module.roots.each { root ->
+				java.srcDir new File(modsDir, "${module.dir}/${root}/java")
+				resources.srcDir new File(modsDir, "${module.dir}/${root}/resources")
+			}
+		}
+		resources.srcDir layout.buildDirectory.dir('generated/bundle-mixins')
+		// The bundle has its own fabric.mod.json and its own copies of the mixin configs (below).
+		resources.exclude { element ->
+			def path = element.file.path
+			path.startsWith(modsDir.path) && (element.name == 'fabric.mod.json' || element.name.endsWith('.mixins.json'))
+		}
+	}
+}
+
+// Each mod's mixin config, with the bundle's plugin added: it skips the mixins of a mod that is
+// turned off in the bundle's settings.
+def bundleMixins = tasks.register('bundleMixins') {
+	def out = layout.buildDirectory.dir('generated/bundle-mixins')
+	def sources = modules.collectEntries { [(it.id): new File(modsDir, "${it.dir}/${it.mixins}")] }
+	inputs.files(sources.values())
+	outputs.dir(out)
+	doLast {
+		sources.each { id, source ->
+			def config = new JsonSlurper().parse(source)
+			config.plugin = 'pl.endernoch.mods.ModuleMixinPlugin'
+			def target = out.get().file("endernoch-mods.${id}.mixins.json").asFile
+			target.parentFile.mkdirs()
+			target.text = JsonOutput.prettyPrint(JsonOutput.toJson(config))
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	// Only for the settings button in Mod Menu; the bundle runs without Mod Menu installed.
+	compileOnly "com.terraformersmc:modmenu:${project.modmenu_version}"
+	// Options Icon uses Fabric API's screen events; without Fabric API that one mod stays off.
+	compileOnly "net.fabricmc.fabric-api:fabric-screen-api-v1:${project.fabric_screen_api_version}"
+}
+
+processResources {
+	dependsOn bundleMixins
+	duplicatesStrategy = DuplicatesStrategy.FAIL
+	def version = project.version
+	inputs.property "version", version
+
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+}
+
+java {
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}
+
+jar {
+	from("LICENSE")
+}

@@ -1,0 +1,49 @@
+{
+	"schemaVersion": 1,
+	"id": "endernoch-mods",
+	"version": "${version}",
+	"name": "EnderNoch's Mods",
+	"description": "All of EnderNoch's mods in one: Centered Loading Bar, Hotbar Numbers, Options Icon, Pack Tree and Random Teleport. Each can be turned on or off, and set up, on its own tab in the settings.",
+	"authors": [
+		"EnderNoch"
+	],
+	"contact": {
+		"homepage": "https://github.com/EnderNoch/Minecraft-Projects",
+		"sources": "https://github.com/EnderNoch/Minecraft-Projects",
+		"issues": "https://github.com/EnderNoch/Minecraft-Projects/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/endernoch-mods/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			"pl.endernoch.mods.EnderNochModsClient"
+		],
+		"modmenu": [
+			"pl.endernoch.mods.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"endernoch-mods.centered-loading-bar.mixins.json",
+		"endernoch-mods.hotbar-numbers.mixins.json",
+		"endernoch-mods.options-icon.mixins.json",
+		"endernoch-mods.pack-tree.mixins.json",
+		"endernoch-mods.random-teleport.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25"
+	},
+	"recommends": {
+		"fabric-api": "*",
+		"modmenu": "*"
+	},
+	"breaks": {
+		"centered-loading-bar": "*",
+		"hotbar-numbers": "*",
+		"options-icon": "*",
+		"pack-tree": "*",
+		"random-teleport": "*"
+	}
+}

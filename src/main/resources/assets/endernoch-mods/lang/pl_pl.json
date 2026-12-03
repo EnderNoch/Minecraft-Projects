@@ -1,0 +1,18 @@
+{
+	"endernoch-mods.title": "Mody EnderNocha",
+	"endernoch-mods.enabled": "Mod",
+	"endernoch-mods.enabled.on": "Włączony",
+	"endernoch-mods.enabled.off": "Wyłączony",
+	"endernoch-mods.enabled.tooltip": "%s\n\nWłączenie albo wyłączenie moda zadziała po ponownym uruchomieniu gry.",
+	"endernoch-mods.enabled.tooltip.missing": "%s\n\nPotrzebuje moda %s, którego nie ma, więc zostaje wyłączony.",
+	"endernoch-mods.settings": "Ustawienia",
+	"endernoch-mods.no_settings": "Ten mod nie ma innych ustawień.",
+	"endernoch-mods.restart.needed": "Restartuje grę, żeby włączone i wyłączone mody zaczęły działać.",
+	"endernoch-mods.restart.not_needed": "Nie trzeba restartować: żaden mod nie został włączony ani wyłączony.",
+	"endernoch-mods.restart.in_world": "Najpierw wyjdź ze świata; gra restartuje się z ekranu głównego.",
+	"endernoch-mods.centered-loading-bar.description": "Chowa logo Mojang na ekranach ładowania i przesuwa pasek ładowania na środek.",
+	"endernoch-mods.hotbar-numbers.description": "Rysuje cyfry 1-9 nad miejscami na pasku, na ekranie gry i w każdym ekwipunku.",
+	"endernoch-mods.options-icon.description": "Przenosi Ustawienia do rzędu ikon na ekranie głównym, a na ich miejscu stawia przycisk Zrestartuj grę.",
+	"endernoch-mods.pack-tree.description": "Grupuje paczki zasobów w foldery na ekranie paczek, bez zmiany ich kolejności.",
+	"endernoch-mods.random-teleport.description": "Dodaje /rtp, które teleportuje wpisującego gracza w losowe bezpieczne miejsce na powierzchni. Jego ustawienie jest na serwerze: /rtp allplayers true albo false."
+}
