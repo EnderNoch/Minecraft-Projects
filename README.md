@@ -4,7 +4,7 @@ Minecraft mods and resource packs by [EnderNoch](https://github.com/EnderNoch), 
 Java Edition 26.3. Each one does one small thing, stays close to vanilla and is tested in the
 game before it goes out.
 
-*[Po polsku niżej.](#po-polsku)*
+*[Po polsku niżej.](#user-content-po-polsku)*
 
 ## EnderNoch's Mods: all the mods in one
 
@@ -55,7 +55,19 @@ again; a Restart Game button is right there.
 The mods are downloaded from **Releases** in their repositories (the link in the table). The
 resource packs are on Modrinth, where the Modrinth App or Prism Launcher installs them by name,
 and also under Releases in their repositories. Mods need a profile with
-[Fabric Loader](https://fabricmc.net/use/) and go into the `mods` fol## Po polsku
+[Fabric Loader](https://fabricmc.net/use/) and go into the `mods` folder; resource packs go,
+still zipped, into the `resourcepacks` folder and are turned on in **Options → Resource Packs**.
+
+## License
+
+Each project has its own license, see its repository. EnderNoch's Mods (the code in this
+repository) is under the [MIT License](LICENSE).
+
+Not official Minecraft products. Not approved by or associated with Mojang or Microsoft.
+
+---
+
+## Po polsku
 
 Mody i paczki zasobów od [EnderNoch](https://github.com/EnderNoch) do Minecraft Java Edition 26.3.
 Każdy robi jedną małą rzecz, trzyma się wyglądu vanilli i jest sprawdzony w grze, zanim trafi do
@@ -65,7 +77,7 @@ sieci.
 
 <img src="images/endernochs-mods-icon.png" width="128" alt="Ikona EnderNoch's Mods">
 
-![Ekran EnderNoch's Mods: zakładka na każdy mod, tu Hotbar Numbers z włącznikiem i ustawieniami](screenshots/mods.png)
+![Ekran EnderNoch's Mods: zakładka na każdy mod, tu Hotbar Numbers z włącznikiem i ustawieniami](screenshots/mods-pl.png)
 
 To repozytorium jest też osobnym modem: **EnderNoch's Mods** łączy [Centered Loading Bar](https://github.com/EnderNoch/Centered-Loading-Bar), [Hotbar
 Numbers](https://github.com/EnderNoch/Hotbar-Numbers), [Options Icon](https://github.com/EnderNoch/Options-Icon), [Pack Tree](https://github.com/EnderNoch/Pack-Tree) i
@@ -94,13 +106,13 @@ ekranie.
 | <img src="images/centered-loading-bar-icon.png" width="96" alt=""> | **[Centered Loading Bar](https://github.com/EnderNoch/Centered-Loading-Bar)**<br>mod Fabric | Chowa logo Mojang Studios na ekranach ładowania i przesuwa pasek ładowania na środek ekranu. Działa tylko po stronie klienta, potrzebuje samego Fabric Loadera.<br>[Releases](https://github.com/EnderNoch/Centered-Loading-Bar/releases/latest) |
 | | Screenshot | <img src="images/centered-loading-bar.png" width="420" alt="Centered Loading Bar"> |
 | <img src="images/hotbar-numbers-icon.png" width="96" alt=""> | **[Hotbar Numbers](https://github.com/EnderNoch/Hotbar-Numbers)**<br>mod Fabric | Cyfry 1-9 na slotach paska, nad przedmiotami, na dole ekranu i w każdym oknie z ekwipunkiem, czcionką gry. Działa tylko po stronie klienta, potrzebuje samego Fabric Loadera.<br>[Releases](https://github.com/EnderNoch/Hotbar-Numbers/releases) |
-| | Screenshot | <img src="images/hotbar-numbers.png" width="420" alt="Hotbar Numbers"> |
+| | Screenshot | <img src="images/hotbar-numbers-pl.png" width="420" alt="Hotbar Numbers"> |
 | <img src="images/options-icon-icon.png" width="96" alt=""> | **[Options Icon](https://github.com/EnderNoch/Options-Icon)**<br>mod Fabric | Przenosi Ustawienia do paska ikon na ekranie głównym, a na ich miejscu daje Zrestartuj grę; menu pauzy bez zmian. Działa tylko po stronie klienta, potrzebuje Fabric API.<br>[Releases](https://github.com/EnderNoch/Options-Icon/releases) |
-| | Screenshot | <img src="images/options-icon.png" width="420" alt="Options Icon"> |
+| | Screenshot | <img src="images/options-icon-pl.png" width="420" alt="Options Icon"> |
 | <img src="images/pack-tree-icon.png" width="96" alt=""> | **[Pack Tree](https://github.com/EnderNoch/Pack-Tree)**<br>mod Fabric, Quilt, NeoForge i Forge | Grupuje paczki zasobów w foldery, które otwiera się i zamyka na ekranie paczek, bez zmiany kolejności, w jakiej gra je wczytuje. Działa tylko po stronie klienta.<br>[Releases](https://github.com/EnderNoch/Pack-Tree/releases) |
-| | Screenshot | <img src="images/pack-tree.png" width="420" alt="Pack Tree"> |
+| | Screenshot | <img src="images/pack-tree-pl.png" width="420" alt="Pack Tree"> |
 | <img src="images/random-teleport-icon.png" width="96" alt=""> | **[Random Teleport](https://github.com/EnderNoch/Random-Teleport)**<br>mod Fabric | Dodaje `/rtp`: gracz, który to wpisze, ląduje w losowym bezpiecznym miejscu na powierzchni, 500–5000 bloków od spawnu. Dla operatorów jak `/tp` albo dla wszystkich graczy, jeśli serwer na to pozwoli. Działa po stronie serwera, potrzebuje samego Fabric Loadera.<br>[Releases](https://github.com/EnderNoch/Random-Teleport/releases) |
-| | Screenshot | <img src="images/random-teleport.png" width="420" alt="Random Teleport"> |
+| | Screenshot | <img src="images/random-teleport-pl.png" width="420" alt="Random Teleport"> |
 | <img src="images/monocraft-font-icon.png" width="96" alt=""> | **[Monocraft Font](https://github.com/EnderNoch/Monocraft-Font)**<br>paczka zasobów | Cały tekst w grze rysowany czcionką Monocraft w stylu Minecrafta, co do piksela na siatce vanilli.<br>[Modrinth](https://modrinth.com/resourcepack/monocraft-font) · [Releases](https://github.com/EnderNoch/Monocraft-Font/releases) |
 | | Screenshot | <img src="images/monocraft-font.png" width="420" alt="Monocraft Font"> |
 | <img src="images/bedrock-breaking-animation-icon.png" width="96" alt=""> | **[Bedrock Breaking Animation](https://github.com/EnderNoch/Bedrock-Breaking-Animation)**<br>paczka zasobów | Pęknięcia na niszczonym bloku rysowane jak w Bedrock Edition: ciemne rysy wcięte w blok, także z opcją Ulepszona przejrzystość.<br>[Modrinth](https://modrinth.com/resourcepack/bedrock-breaking-animation) · [Releases](https://github.com/EnderNoch/Bedrock-Breaking-Animation/releases) |
