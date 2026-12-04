@@ -35,7 +35,7 @@ def modules = [
 	 mixins: 'src/main/resources/options-icon.mixins.json'],
 	[id: 'pack-tree', dirs: ['pack-tree', 'Pack-Tree'], roots: ['common/src/main', 'fabric/src/main'],
 	 mixins: 'common/src/main/resources/pack-tree.mixins.json'],
-	[id: 'random-teleport', dirs: ['Random Teleport', 'Random-Teleport'], roots: ['src/main'],
+	[id: 'random-teleport', dirs: ['Random Teleport Command', 'Random-Teleport-Command', 'Random Teleport', 'Random-Teleport'], roots: ['src/main'],
 	 mixins: 'src/main/resources/random-teleport.mixins.json'],
 ]
 modules.each { module ->

@@ -14,7 +14,7 @@ game before it goes out.
 
 This repository is also a mod of its own: **EnderNoch's Mods** puts [Centered Loading Bar](https://github.com/EnderNoch/Centered-Loading-Bar), [Hotbar
 Numbers](https://github.com/EnderNoch/Hotbar-Numbers), [Options Icon](https://github.com/EnderNoch/Options-Icon), [Pack Tree](https://github.com/EnderNoch/Pack-Tree) and
-[Random Teleport](https://github.com/EnderNoch/Random-Teleport) into one jar, so one file in the `mods` folder replaces five. Its settings (the button next to it in
+[Random Teleport](https://github.com/EnderNoch/Random-Teleport-Command) into one jar, so one file in the `mods` folder replaces five. Its settings (the button next to it in
 [Mod Menu](https://modrinth.com/mod/modmenu)) have a tab for each mod, like the Create World screen:
 at the top of the tab the mod is turned on or off, under it are the mod's own settings, the same
 as when it is installed on its own. Turning a mod on or off takes effect when the game starts
@@ -43,7 +43,7 @@ again; a Restart Game button is right there.
 | <img src="images/options-icon-icon.png" width="96" alt=""> | Screenshot | <img src="images/options-icon.png" width="420" alt="Options Icon"> |
 | <img src="images/pack-tree-icon.png" width="96" alt=""> | **[Pack Tree](https://github.com/EnderNoch/Pack-Tree)**<br>Mod for Fabric, Quilt, NeoForge and Forge | Groups resource packs into folders you open and close on the pack screen, without changing the order the game loads them in. Client-side.<br>[Releases](https://github.com/EnderNoch/Pack-Tree/releases) |
 | <img src="images/pack-tree-icon.png" width="96" alt=""> | Screenshot | <img src="images/pack-tree.png" width="420" alt="Pack Tree"> |
-| <img src="images/random-teleport-icon.png" width="96" alt=""> | **[Random Teleport](https://github.com/EnderNoch/Random-Teleport)**<br>Fabric mod | Adds `/rtp`: the player who types it lands on a random safe spot on the surface, 500 to 5000 blocks from spawn. For operators like `/tp`, or for every player if the server allows it. Server-side, needs only Fabric Loader.<br>[Releases](https://github.com/EnderNoch/Random-Teleport/releases) |
+| <img src="images/random-teleport-icon.png" width="96" alt=""> | **[Random Teleport](https://github.com/EnderNoch/Random-Teleport-Command)**<br>Fabric mod | Adds `/rtp`: the player who types it lands on a random safe spot on the surface, 500 to 5000 blocks from spawn. For operators like `/tp`, or for every player if the server allows it. Server-side, needs only Fabric Loader.<br>[Releases](https://github.com/EnderNoch/Random-Teleport-Command/releases) |
 | <img src="images/random-teleport-icon.png" width="96" alt=""> | Screenshot | <img src="images/random-teleport.png" width="420" alt="Random Teleport"> |
 | <img src="images/monocraft-font-icon.png" width="96" alt=""> | **[Monocraft Font](https://github.com/EnderNoch/Monocraft-Font)**<br>Resource pack | Draws all of the game's text in Monocraft, a Minecraft-style monospaced font, pixel-exact on the vanilla grid.<br>[Modrinth](https://modrinth.com/resourcepack/monocraft-font) · [Releases](https://github.com/EnderNoch/Monocraft-Font/releases) |
 | <img src="images/monocraft-font-icon.png" width="96" alt=""> | Screenshot | <img src="images/monocraft-font.png" width="420" alt="Monocraft Font"> |
@@ -83,7 +83,7 @@ sieci.
 
 To repozytorium jest też osobnym modem: **EnderNoch's Mods** łączy [Centered Loading Bar](https://github.com/EnderNoch/Centered-Loading-Bar), [Hotbar
 Numbers](https://github.com/EnderNoch/Hotbar-Numbers), [Options Icon](https://github.com/EnderNoch/Options-Icon), [Pack Tree](https://github.com/EnderNoch/Pack-Tree) i
-[Random Teleport](https://github.com/EnderNoch/Random-Teleport) w jednym pliku jar, więc jeden plik w folderze `mods` zastępuje pięć. Jego
+[Random Teleport](https://github.com/EnderNoch/Random-Teleport-Command) w jednym pliku jar, więc jeden plik w folderze `mods` zastępuje pięć. Jego
 ustawienia (przycisk obok niego w [Mod Menu](https://modrinth.com/mod/modmenu)) mają zakładkę dla
 każdego moda, jak ekran tworzenia świata: na górze zakładki mod się włącza albo wyłącza, pod spodem
 są jego własne ustawienia, takie same jak wtedy, gdy jest zainstalowany osobno. Włączenie albo
@@ -113,7 +113,7 @@ ekranie.
 | <img src="images/options-icon-icon.png" width="96" alt=""> | Screenshot | <img src="images/options-icon-pl.png" width="420" alt="Options Icon"> |
 | <img src="images/pack-tree-icon.png" width="96" alt=""> | **[Pack Tree](https://github.com/EnderNoch/Pack-Tree)**<br>mod Fabric, Quilt, NeoForge i Forge | Grupuje paczki zasobów w foldery, które otwiera się i zamyka na ekranie paczek, bez zmiany kolejności, w jakiej gra je wczytuje. Działa tylko po stronie klienta.<br>[Releases](https://github.com/EnderNoch/Pack-Tree/releases) |
 | <img src="images/pack-tree-icon.png" width="96" alt=""> | Screenshot | <img src="images/pack-tree-pl.png" width="420" alt="Pack Tree"> |
-| <img src="images/random-teleport-icon.png" width="96" alt=""> | **[Random Teleport](https://github.com/EnderNoch/Random-Teleport)**<br>mod Fabric | Dodaje `/rtp`: gracz, który to wpisze, ląduje w losowym bezpiecznym miejscu na powierzchni, 500–5000 bloków od spawnu. Dla operatorów jak `/tp` albo dla wszystkich graczy, jeśli serwer na to pozwoli. Działa po stronie serwera, potrzebuje samego Fabric Loadera.<br>[Releases](https://github.com/EnderNoch/Random-Teleport/releases) |
+| <img src="images/random-teleport-icon.png" width="96" alt=""> | **[Random Teleport](https://github.com/EnderNoch/Random-Teleport-Command)**<br>mod Fabric | Dodaje `/rtp`: gracz, który to wpisze, ląduje w losowym bezpiecznym miejscu na powierzchni, 500–5000 bloków od spawnu. Dla operatorów jak `/tp` albo dla wszystkich graczy, jeśli serwer na to pozwoli. Działa po stronie serwera, potrzebuje samego Fabric Loadera.<br>[Releases](https://github.com/EnderNoch/Random-Teleport-Command/releases) |
 | <img src="images/random-teleport-icon.png" width="96" alt=""> | Screenshot | <img src="images/random-teleport-pl.png" width="420" alt="Random Teleport"> |
 | <img src="images/monocraft-font-icon.png" width="96" alt=""> | **[Monocraft Font](https://github.com/EnderNoch/Monocraft-Font)**<br>paczka zasobów | Cały tekst w grze rysowany czcionką Monocraft w stylu Minecrafta, co do piksela na siatce vanilli.<br>[Modrinth](https://modrinth.com/resourcepack/monocraft-font) · [Releases](https://github.com/EnderNoch/Monocraft-Font/releases) |
 | <img src="images/monocraft-font-icon.png" width="96" alt=""> | Screenshot | <img src="images/monocraft-font.png" width="420" alt="Monocraft Font"> |
