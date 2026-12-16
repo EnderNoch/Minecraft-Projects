@@ -16,7 +16,7 @@ import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.options.OptionsSubScreen;
 import net.minecraft.client.gui.screens.worldselection.CreateWorldScreen;
 import net.minecraft.client.input.KeyEvent;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.network.chat.CommonComponents;
 import net.minecraft.network.chat.Component;
 import pl.endernoch.optionsicon.BundleRestart;
@@ -44,7 +44,7 @@ public class ModsScreen extends OptionsSubScreen {
 		for (Module module : Module.values()) {
 			this.tabs.add(new ModuleTab(module));
 		}
-		this.tabBar = WideTabBar.of(this.tabManager, this.width, this.tabs);
+		this.tabBar = WideTabBar.of(this.tabManager, this.width, this.tabs, tab -> ((ModuleTab) tab).title);
 		this.addRenderableWidget(this.tabBar);
 
 		LinearLayout footer = this.layout.addToFooter(LinearLayout.horizontal().spacing(8));
@@ -109,14 +109,14 @@ public class ModsScreen extends OptionsSubScreen {
 	}
 
 	@Override
-	public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float a) {
-		super.extractRenderState(graphics, mouseX, mouseY, a);
-		graphics.blit(RenderPipelines.GUI_TEXTURED, Screen.FOOTER_SEPARATOR, 0, this.height - this.layout.getFooterHeight(), 0.0F, 0.0F, this.width, 2, 32, 2);
+	public void extractRenderState(GuiGraphicsExtractor graphics) {
+		super.extractRenderState(graphics);
+		graphics.blit(GuiPipeline.TEXTURED, Screen.FOOTER_SEPARATOR, 0, this.height - this.layout.getFooterHeight(), 0.0F, 0.0F, this.width, 2, 32, 2);
 	}
 
 	@Override
 	protected void extractMenuBackground(GuiGraphicsExtractor graphics) {
-		graphics.blit(RenderPipelines.GUI_TEXTURED, CreateWorldScreen.TAB_HEADER_BACKGROUND, 0, 0, 0.0F, 0.0F, this.width, this.layout.getHeaderHeight(), 16, 16);
+		graphics.blit(GuiPipeline.TEXTURED, CreateWorldScreen.TAB_HEADER_BACKGROUND, 0, 0, 0.0F, 0.0F, this.width, this.layout.getHeaderHeight(), 16, 16);
 		this.extractMenuBackground(graphics, 0, this.layout.getHeaderHeight(), this.width, this.height);
 	}
 
@@ -147,8 +147,10 @@ public class ModsScreen extends OptionsSubScreen {
 		final OptionsList list;
 		final ModulePages.Page page;
 
+		final Component title;
+
 		ModuleTab(Module module) {
-			super(Component.literal(module.displayName));
+			this.title = Component.literal(module.displayName);
 			this.list = new OptionsList(ModsScreen.this.minecraft, ModsScreen.this.width, ModsScreen.this);
 			this.page = ModulePages.of(module, ModsScreen.this);
 

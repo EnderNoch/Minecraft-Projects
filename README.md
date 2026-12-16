@@ -1,7 +1,7 @@
 # Minecraft Projects
 
 Minecraft mods and resource packs by [EnderNoch](https://github.com/EnderNoch), for Minecraft
-Java Edition 26.3. Each one does one small thing, stays close to vanilla and is tested in the
+Java Edition 26.4. Each one does one small thing, stays close to vanilla and is tested in the
 game before it goes out.
 
 *[Po polsku niżej.](#user-content-po-polsku)*
@@ -71,7 +71,7 @@ Not official Minecraft products. Not approved by or associated with Mojang or Mi
 
 *[In English above.](#user-content-minecraft-projects)*
 
-Mody i paczki zasobów od [EnderNoch](https://github.com/EnderNoch) do Minecraft Java Edition 26.3.
+Mody i paczki zasobów od [EnderNoch](https://github.com/EnderNoch) do Minecraft Java Edition 26.4.
 Każdy robi jedną małą rzecz, trzyma się wyglądu vanilli i jest sprawdzony w grze, zanim trafi do
 sieci.
 
